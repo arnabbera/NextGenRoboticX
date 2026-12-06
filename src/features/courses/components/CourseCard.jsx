@@ -206,28 +206,30 @@ export default function CourseCard({ course }) {
   );
 
   return (
-    <div className="group relative w-full rounded-3xl shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-      {canOpen ? (
-        <Link to={`/courses/${id}`} className="block rounded-3xl">
-          {card}
-        </Link>
-      ) : (
-        card
-      )}
+    <div className="group flex w-full flex-col rounded-3xl">
+      <div className="w-full rounded-3xl shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
+        {canOpen ? (
+          <Link to={`/courses/${id}`} className="block rounded-3xl">
+            {card}
+          </Link>
+        ) : (
+          card
+        )}
+      </div>
 
-      <a
-        href={`https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`Share ${title} on X`}
-        title={`Share ${title} on X`}
-        className="absolute left-4 top-4 z-20 inline-flex min-h-9 items-center gap-2 rounded-full bg-black/90 px-3 py-2 text-xs font-semibold text-white shadow-lg transition hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
-      >
-        <span aria-hidden="true" className="text-base font-bold leading-none">
-          𝕏
-        </span>
-        <span>Share</span>
-      </a>
+      <div className="mt-3 flex justify-start px-1">
+        <a
+          href={`https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Share ${title} on X`}
+          title={`Share ${title} on X`}
+          className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-black px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+        >
+          <span aria-hidden="true" className="text-base font-bold leading-none">𝕏</span>
+          <span>Share on X</span>
+        </a>
+      </div>
     </div>
-  );
+  ););
 }
