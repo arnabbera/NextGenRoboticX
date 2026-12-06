@@ -231,5 +231,5 @@ export default function CourseCard({ course }) {
         </a>
       </div>
     </div>
-  ););
+  );
 }
