@@ -2,7 +2,6 @@ const FIREBASE_PROJECT_ID = "nextgenroboticx";
 const PASS_AMOUNT = 9900;
 const PASS_CURRENCY = "INR";
 const PASS_PRODUCT = "all-nine-projects-lifetime";
-const LAUNCH_COURSE_ACCESS_AMOUNT = 4900;
 const REGULAR_COURSE_ACCESS_AMOUNT = 4900;
 const COURSE_LAUNCH_LIMIT = 100;
 const ANALYTICS_EVENTS = new Set([
