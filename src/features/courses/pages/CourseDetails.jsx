@@ -190,9 +190,9 @@ export default function CourseDetails() {
   const [courseOffer, setCourseOffer] = useState(null);
 
   const course = courses.find((c) => c.id === courseId);
-  const displayedPrice = courseOffer?.price ?? course?.price ?? 199;
-  const regularPrice = courseOffer?.regularPrice ?? course?.regularPrice ?? 499;
-  const launchActive = courseOffer?.launchActive ?? Boolean(course?.launchLimit);
+  const displayedPrice = courseOffer?.price ?? course?.price ?? 49;
+  const regularPrice = courseOffer?.regularPrice ?? course?.regularPrice ?? 49;
+  const launchActive = courseOffer?.launchActive ?? false;
 
   useEffect(() => {
     if (courseId) trackEvent("course_page_view", { courseId });
