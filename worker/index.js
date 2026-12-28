@@ -1612,12 +1612,7 @@ async function applyCourseSearchMeta(response, env, courseId) {
   const title = `${COURSE_TITLES[courseId]} Online Course | ₹${offer.price} Course Fee`;
   const url = `https://www.nextgenroboticx.com/courses/${courseId}`;
   const image = `https://www.nextgenroboticx.com${configured.image}`;
-  const description = offer.launchActive
-    ? configured.description
-    : configured.description.replace(
-        /Launch offer ₹199 for the first 100 students; regular price ₹499\.|Introductory enrollment is ₹199 for the first 100 students\./,
-        "Enrollment is available for ₹499."
-      );
+  const description = configured.description;
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Course",
