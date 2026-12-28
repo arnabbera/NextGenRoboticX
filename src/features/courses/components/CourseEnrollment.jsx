@@ -58,7 +58,7 @@ export default function CourseEnrollment({ course, onStatusChange, onOfferChange
           regularPrice: course.regularPrice ?? 49,
           launchLimit: course.launchLimit ?? 100,
           remaining: course.launchLimit ?? 100,
-          launchActive: true,
+          launchActive: false,
         };
         if (!cancelled) {
           setOffer(fallback);
