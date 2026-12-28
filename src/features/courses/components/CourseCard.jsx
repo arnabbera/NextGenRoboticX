@@ -26,8 +26,8 @@ export default function CourseCard({ course }) {
     status,
     certificate,
     enrolled,
-    price = 199,
-    regularPrice = 499,
+    price = 49,
+    regularPrice = 49,
     launchLimit,
   } = course;
 
@@ -51,7 +51,7 @@ export default function CourseCard({ course }) {
     regularPrice,
     launchLimit,
     remaining: launchLimit,
-    launchActive: Boolean(launchLimit),
+    launchActive: false,
   });
 
   useEffect(() => {
