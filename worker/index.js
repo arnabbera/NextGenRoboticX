@@ -2,8 +2,8 @@ const FIREBASE_PROJECT_ID = "nextgenroboticx";
 const PASS_AMOUNT = 9900;
 const PASS_CURRENCY = "INR";
 const PASS_PRODUCT = "all-nine-projects-lifetime";
-const LAUNCH_COURSE_ACCESS_AMOUNT = 19900;
-const REGULAR_COURSE_ACCESS_AMOUNT = 49900;
+const LAUNCH_COURSE_ACCESS_AMOUNT = 4900;
+const REGULAR_COURSE_ACCESS_AMOUNT = 4900;
 const COURSE_LAUNCH_LIMIT = 100;
 const ANALYTICS_EVENTS = new Set([
   "homepage_view",
@@ -30,6 +30,7 @@ const PURCHASABLE_COURSE_IDS = new Set([
   "arduino-programming",
   "raspberry-pi",
   "internet-of-things",
+  "embedded-systems",
   "pcb-design-hardware-development",
   "drone-technology",
 ]);
@@ -544,10 +545,8 @@ async function getCourseOffer(env, courseId) {
   validateCourseId(courseId);
   const storedCount = await requireKv(env).get(courseSalesCountKey(courseId));
   const paidEnrollments = Math.max(0, Number.parseInt(storedCount || "0", 10) || 0);
-  const launchActive = paidEnrollments < COURSE_LAUNCH_LIMIT;
-  const amount = launchActive
-    ? LAUNCH_COURSE_ACCESS_AMOUNT
-    : REGULAR_COURSE_ACCESS_AMOUNT;
+  const launchActive = false;
+  const amount = REGULAR_COURSE_ACCESS_AMOUNT;
 
   return {
     amount,
@@ -1538,11 +1537,11 @@ async function handleApi(request, env, url) {
 
 const COURSE_SEARCH_META = {
   "robotics-foundation": {
-    description: "Learn robotics fundamentals through 10 structured chapters, practical projects, assessments and a certificate. Introductory enrollment is ₹199 for the first 100 students.",
+    description: "Learn robotics fundamentals through 10 structured chapters, practical projects, assessments and a certificate. Course enrollment is ₹49.",
     image: "/images/courses/robotics.jpg",
   },
   "arduino-programming": {
-    description: "Learn Arduino programming, Embedded C, GPIO, PWM, interrupts, communication, sensors and projects. Launch offer ₹199 for the first 100 students; regular price ₹499.",
+    description: "Learn Arduino programming, Embedded C, GPIO, PWM, interrupts, communication, sensors and projects. Course enrollment is ₹49.",
     image: "/images/courses/arduino.jpg",
   },
   "raspberry-pi": {
@@ -1610,7 +1609,7 @@ async function applyCourseSearchMeta(response, env, courseId) {
   if (!configured || !PURCHASABLE_COURSE_IDS.has(courseId)) return response;
 
   const offer = await getCourseOffer(env, courseId);
-  const title = `${COURSE_TITLES[courseId]} Online Course | ₹${offer.price} Launch Offer`;
+  const title = `${COURSE_TITLES[courseId]} Online Course | ₹${offer.price} Course Fee`;
   const url = `https://www.nextgenroboticx.com/courses/${courseId}`;
   const image = `https://www.nextgenroboticx.com${configured.image}`;
   const description = offer.launchActive
