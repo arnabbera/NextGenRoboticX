@@ -25,11 +25,11 @@ export default function CourseEnrollment({ course, onStatusChange, onOfferChange
   const { user } = useAuth();
   const location = useLocation();
   const [offer, setOffer] = useState({
-    price: course.price ?? 199,
-    regularPrice: course.regularPrice ?? 499,
+    price: course.price ?? 49,
+    regularPrice: course.regularPrice ?? 49,
     launchLimit: course.launchLimit ?? 100,
     remaining: course.launchLimit ?? 100,
-    launchActive: true,
+    launchActive: false,
   });
   const price = offer.price;
   const [active, setActive] = useState(false);
@@ -54,8 +54,8 @@ export default function CourseEnrollment({ course, onStatusChange, onOfferChange
       })
       .catch(() => {
         const fallback = {
-          price: course.price ?? 199,
-          regularPrice: course.regularPrice ?? 499,
+          price: course.price ?? 49,
+          regularPrice: course.regularPrice ?? 49,
           launchLimit: course.launchLimit ?? 100,
           remaining: course.launchLimit ?? 100,
           launchActive: true,
