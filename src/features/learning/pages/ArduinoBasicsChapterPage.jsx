@@ -160,13 +160,6 @@ export default function ArduinoBasicsChapterPage() {
                   <p className="text-slate-500">Chapter 2 • Reading, coding and assessment</p>
                 </div>
               </div>
-              <div className="flex aspect-video items-center justify-center rounded-2xl bg-gradient-to-br from-slate-900 via-teal-950 to-blue-950 p-8 text-center text-white">
-                <div>
-                  <PlayCircle className="mx-auto text-cyan-300" size={64} />
-                  <h3 className="mt-5 text-2xl font-bold">Video lesson coming soon</h3>
-                  <p className="mt-3 text-cyan-100">Use the guided notes and Blink program below to complete this chapter.</p>
-                </div>
-              </div>
               <ChapterVideoManager chapter={2} />
             </section>
 
