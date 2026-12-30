@@ -312,7 +312,18 @@ Understanding loop()
   },
 
   "artificial-intelligence": {
-    chapters: [],
+    chapters: [
+      { id: 1, title: "Introduction to Artificial Intelligence and Intelligent Systems", duration: "45 min", video: "", pdf: "", notes: "Understand AI, machine learning and deep learning; explore real-world applications, limitations and the lifecycle of an AI project.", quiz: true, project: false, resources: [], code: [] },
+      { id: 2, title: "Python Foundations for AI and Data Handling", duration: "60 min", video: "", pdf: "", notes: "Work with Python basics, notebooks, data structures and introductory data-handling libraries.", quiz: true, project: true, resources: [], code: [] },
+      { id: 3, title: "Mathematics, Statistics and Data Preparation for AI", duration: "60 min", video: "", pdf: "", notes: "Explore descriptive statistics, probability, vectors, matrices, features, labels, data cleaning and train-test separation.", quiz: true, project: true, resources: [], code: [] },
+      { id: 4, title: "Machine Learning Fundamentals: Supervised and Unsupervised Learning", duration: "70 min", video: "", pdf: "", notes: "Compare regression, classification and clustering; understand training data, features, labels and baseline models.", quiz: true, project: true, resources: [], code: [] },
+      { id: 5, title: "Model Training, Evaluation and Overfitting", duration: "65 min", video: "", pdf: "", notes: "Study validation, evaluation metrics, confusion matrices, error analysis, overfitting and model generalisation.", quiz: true, project: true, resources: [], code: [] },
+      { id: 6, title: "Neural Networks and Deep Learning Fundamentals", duration: "70 min", video: "", pdf: "", notes: "Understand neurons, layers, weights, activation functions, loss functions, optimisation and introductory deep-learning workflows.", quiz: true, project: true, resources: [], code: [] },
+      { id: 7, title: "Computer Vision: Image Processing and Object Detection", duration: "75 min", video: "", pdf: "", notes: "Explore image representation, preprocessing, image classification and object-detection concepts through guided examples.", quiz: true, project: true, resources: [], code: [] },
+      { id: 8, title: "Natural Language Processing and Generative AI Fundamentals", duration: "70 min", video: "", pdf: "", notes: "Explore text processing, language-model concepts, prompt design, generative AI workflows and responsible use.", quiz: true, project: true, resources: [], code: [] },
+      { id: 9, title: "AI in Robotics: Perception, Decision-Making and Edge Deployment", duration: "75 min", video: "", pdf: "", notes: "Connect AI perception and prediction to robot behaviour; examine sensors, latency, compute constraints, edge deployment and safety.", quiz: true, project: true, resources: [], code: [] },
+      { id: 10, title: "Final Project: Build and Evaluate an AI-Powered Application", duration: "90 min", video: "", pdf: "", notes: "Plan and build a small AI application, evaluate its results, document the data and model choices, and explain limitations.", quiz: true, project: true, resources: [], code: [] },
+    ],
   },
 
   "drone-technology": {
