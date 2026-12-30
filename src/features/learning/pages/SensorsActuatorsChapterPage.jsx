@@ -166,13 +166,6 @@ export default function SensorsActuatorsChapterPage() {
                   <p className="text-slate-500">Chapter 3 • Reading, interfacing and assessment</p>
                 </div>
               </div>
-              <div className="flex aspect-video items-center justify-center rounded-2xl bg-gradient-to-br from-slate-900 via-emerald-950 to-blue-950 p-8 text-center text-white">
-                <div>
-                  <Activity className="mx-auto text-emerald-300" size={64} aria-hidden="true" />
-                  <h3 className="mt-5 text-2xl font-bold">From sensing to physical action</h3>
-                  <p className="mt-3 text-emerald-100">Learn how robots observe their environment and safely produce movement.</p>
-                </div>
-              </div>
               <ChapterVideoManager chapter={3} />
             </section>
 
