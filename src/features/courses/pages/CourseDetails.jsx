@@ -42,6 +42,22 @@ const COURSE_OVERVIEWS = {
       "Final Project: Build a Smart Sensor-Based Automation System",
     ],
   },
+  "autonomous-drones-ai-navigation": {
+    heading: "Autonomous Drones & AI-Based Navigation Course Summary",
+    summary: "Explore autonomous UAV technology from drone architecture and flight-controller concepts to navigation sensors, Python interfaces, computer vision, mission planning and safety systems. Practical activities are simulation-led and focus on safe, supervised development rather than unsupervised real-world flight.",
+    chapters: [
+      "Introduction to Autonomous UAV Systems",
+      "Drone Hardware and Flight Controller Architecture",
+      "Propulsion, ESCs, Batteries and Power Management",
+      "IMU, GNSS and Navigation Sensors",
+      "Flight Controller Configuration and Calibration",
+      "Python and Drone Software Interfaces",
+      "Computer Vision and AI-Based Drone Perception",
+      "Simulation, GPS Navigation and Mission Planning",
+      "Telemetry, Obstacle Awareness and Safety Systems",
+      "Final Project: AI-Assisted Autonomous Drone Mission",
+    ],
+  },
   "ros2-autonomous-mobile-robotics": {
     heading: "ROS 2 & Autonomous Mobile Robotics Course Summary",
     summary: "Learn to develop autonomous mobile robot software using ROS 2. Progress from Linux and ROS communication concepts to robot modelling, sensor integration, simulation, SLAM, localization and autonomous navigation. The capstone is designed around a simulated mobile robot, so learners can practise core workflows without requiring a physical robot.",
