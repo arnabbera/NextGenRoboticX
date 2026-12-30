@@ -288,6 +288,33 @@ const courses = [
     ],
   },
 
+
+  {
+    id: "autonomous-drones-ai-navigation",
+    title: "Autonomous Drones & AI-Based Navigation",
+    category: "Robotics",
+    level: "Intermediate to Advanced",
+    duration: "4 Months",
+    chapters: 10,
+    students: 0,
+    progress: 0,
+    status: "Available",
+    price: 49,
+    regularPrice: 49,
+    launchLimit: 100,
+    certificate: true,
+    image: `${BASE}images/courses/autonomous-drones-ai-navigation.jpg`,
+    description:
+      "Explore UAV systems, flight-controller concepts, navigation sensors, telemetry, computer vision and autonomous mission planning through simulation-led projects.",
+    learningOutcomes: [
+      "Explain UAV architecture, flight-control systems and safety principles",
+      "Understand propulsion, ESCs, batteries and power management",
+      "Interpret IMU, GNSS and other navigation sensor data",
+      "Explore drone simulation, telemetry and mission planning",
+      "Apply computer vision concepts to simulated autonomous drone tasks",
+    ],
+  },
+
 ];
 
 export default courses;
