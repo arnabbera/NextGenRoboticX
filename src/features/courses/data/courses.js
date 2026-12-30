@@ -315,6 +315,41 @@ const courses = [
     ],
   },
 
+  {
+    id: "ai-robotic-arm-industrial-manipulation", title: "AI Robotic Arm & Industrial Manipulation", category: "Robotics", level: "Intermediate to Advanced", duration: "3 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/ai-robotic-arm.jpg`, description: "Learn robotic manipulators from mechanics and kinematics to computer vision, grasp planning, ROS 2 and MoveIt 2. Build a simulation-led pick-and-place and object-sorting system.", learningOutcomes: ["Explain manipulator structure and degrees of freedom","Apply introductory forward and inverse kinematics","Use Python and vision concepts for object recognition","Understand ROS 2 and MoveIt 2 manipulation workflows","Demonstrate a simulated pick-and-place sorting task"]
+  },
+
+  {
+    id: "edge-ai-smart-robotics-jetson", title: "Edge AI & Smart Robotics with NVIDIA Jetson", category: "AI", level: "Advanced", duration: "3 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/edge-ai-jetson.jpg`, description: "Deploy computer vision and deep-learning models on edge hardware. Learn NVIDIA Jetson workflows, camera integration, model optimisation and real-time intelligent robot applications.", learningOutcomes: ["Explain edge AI architecture and Jetson development workflows","Prepare Linux and Python for edge inference","Run computer-vision models on camera input","Understand model export and TensorRT optimisation","Integrate local AI perception into a robot application"]
+  },
+
+  {
+    id: "robot-simulation-digital-twin-engineering", title: "Robot Simulation & Digital Twin Engineering", category: "Robotics", level: "Intermediate to Advanced", duration: "3 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/robot-digital-twin.jpg`, description: "Create virtual robot models and digital-twin environments using URDF, Gazebo, ROS 2, NVIDIA Isaac Sim and OpenUSD concepts. Validate robot behaviours in simulation before hardware deployment.", learningOutcomes: ["Create robot descriptions using URDF and Xacro concepts","Build physics-based simulation environments","Connect simulated robots with ROS 2","Understand Isaac Sim and OpenUSD workflows","Develop and test a basic robot digital twin"]
+  },
+
+  {
+    id: "industrial-robotics-collaborative-robots", title: "Industrial Robotics & Collaborative Robots", category: "Robotics", level: "Intermediate", duration: "3 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/industrial-cobots.jpg`, description: "Explore industrial robot cells, coordinate systems, PLC integration, machine vision, collaborative robot applications and risk-aware automation through simulation and practical design exercises.", learningOutcomes: ["Explain industrial robot and automation-cell architecture","Understand robot coordinates and programming concepts","Integrate PLC-style logic, sensors and robot I/O","Apply machine vision and collaborative robot concepts","Design a simulated industrial automation cell"]
+  },
+
+  {
+    id: "healthcare-assistive-robotics", title: "Healthcare & Assistive Robotics", category: "Robotics", level: "Intermediate", duration: "2 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/healthcare-robotics.jpg`, description: "Study assistive robotic systems, human-robot interaction, sensing, indoor navigation and safe prototype development for healthcare support applications.", learningOutcomes: ["Identify healthcare and assistive robotics applications","Apply human-centred and accessible design principles","Understand sensing and indoor navigation concepts","Design safety-conscious supervised robot prototypes","Evaluate privacy, usability and reliability"]
+  },
+
+  {
+    id: "swarm-robotics-multi-robot-systems", title: "Swarm Robotics & Multi-Robot Systems", category: "Robotics", level: "Advanced", duration: "3 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/swarm-robotics.jpg`, description: "Develop cooperative multi-robot systems using wireless communication, distributed coordination, formation control, collision avoidance and multi-agent simulation.", learningOutcomes: ["Explain swarm and multi-agent robotics principles","Build communication concepts for connected robots","Apply formation and distributed coordination","Understand collision avoidance and fault tolerance","Evaluate a cooperative multi-robot task"]
+  },
+
+  {
+    id: "vision-language-action-robotics", title: "Vision-Language-Action (VLA) Robotics", category: "AI", level: "Advanced", duration: "3 Months", chapters: 10, students: 0, progress: 0, status: "Available", price: 49, regularPrice: 49, launchLimit: 100, certificate: true,
+    image: `${BASE}images/courses/vla-robotics.jpg`, description: "Explore vision-language models, robot perception, language-conditioned actions, imitation learning and robot policy evaluation through simulation-led manipulation projects.", learningOutcomes: ["Explain vision-language-action robotics concepts","Understand visual perception and multimodal representations","Design constrained language-to-action workflows","Explore teleoperation and imitation learning","Evaluate simulated language-guided manipulation"]
+  }
+
 ];
 
 export default courses;
