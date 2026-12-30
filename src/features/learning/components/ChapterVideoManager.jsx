@@ -85,9 +85,17 @@ export default function ChapterVideoManager({ chapter }) {
 
   return (
     <div className="mt-4 space-y-4">
-      {videoId && (
+      {videoId ? (
         <div className="aspect-video overflow-hidden rounded-2xl bg-slate-950">
           <iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`Chapter ${chapter} video lesson`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+        </div>
+      ) : (
+        <div className="flex aspect-video items-center justify-center rounded-2xl bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 p-8 text-center text-white">
+          <div className="max-w-xl">
+            <PlayCircle className="mx-auto text-blue-300" size={64} aria-hidden="true" />
+            <h3 className="mt-5 text-2xl font-bold">Video lesson coming soon</h3>
+            <p className="mt-3 leading-7 text-blue-100">The video lesson for this chapter has not been added yet.</p>
+          </div>
         </div>
       )}
       {admin && (
