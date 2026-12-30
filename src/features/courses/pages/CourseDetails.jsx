@@ -42,6 +42,22 @@ const COURSE_OVERVIEWS = {
       "Final Project: Build a Smart Sensor-Based Automation System",
     ],
   },
+  "ros2-autonomous-mobile-robotics": {
+    heading: "ROS 2 & Autonomous Mobile Robotics Course Summary",
+    summary: "Learn to develop autonomous mobile robot software using ROS 2. Progress from Linux and ROS communication concepts to robot modelling, sensor integration, simulation, SLAM, localization and autonomous navigation. The capstone is designed around a simulated mobile robot, so learners can practise core workflows without requiring a physical robot.",
+    chapters: [
+      "Introduction to ROS 2 and Autonomous Mobile Robotics",
+      "Linux, Ubuntu and ROS 2 Development Environment",
+      "ROS 2 Nodes, Topics, Services and Actions",
+      "Python Programming with ROS 2",
+      "Robot Modelling with URDF, TF and RViz",
+      "Mobile Robot Sensors: LiDAR, IMU and Odometry",
+      "Gazebo Simulation and Robot Testing",
+      "SLAM, Mapping and Localization",
+      "Autonomous Navigation with Nav2",
+      "Final Project: Build an Autonomous Mobile Robot",
+    ],
+  },
   "physical-ai-humanoid-robotics": {
     heading: "Physical AI & Humanoid Robotics Course Summary",
     summary: "Explore how intelligent systems perceive, reason and act in the physical world. This advanced course introduces humanoid robot structure, sensing, joint control, computer vision, simulation, motion planning and robot learning. Practical work is simulation-led; real humanoid hardware is not required.",
