@@ -234,6 +234,33 @@ const courses = [
       "Build practical robotics projects",
     ],
   },
+
+  {
+    id: "physical-ai-humanoid-robotics",
+    title: "Physical AI & Humanoid Robotics",
+    category: "Robotics",
+    level: "Advanced",
+    duration: "4 Months",
+    chapters: 10,
+    students: 0,
+    progress: 0,
+    status: "Available",
+    price: 49,
+    regularPrice: 49,
+    launchLimit: 100,
+    certificate: true,
+    image: `${BASE}images/courses/physical-ai-humanoid.jpg`,
+    description:
+      "Explore embodied intelligence, humanoid robot architecture, perception, motion control, simulation, robot learning and sim-to-real workflows through guided projects.",
+    learningOutcomes: [
+      "Explain Physical AI and embodied intelligence",
+      "Understand humanoid robot structures, joints and degrees of freedom",
+      "Work with robot sensors, actuators and balance concepts",
+      "Explore robot perception and vision-based interaction",
+      "Develop and evaluate a simulated intelligent humanoid robot",
+    ],
+  },
+
 ];
 
 export default courses;
