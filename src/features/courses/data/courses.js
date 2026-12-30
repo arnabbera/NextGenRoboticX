@@ -261,6 +261,33 @@ const courses = [
     ],
   },
 
+
+  {
+    id: "ros2-autonomous-mobile-robotics",
+    title: "ROS 2 & Autonomous Mobile Robotics",
+    category: "Robotics",
+    level: "Intermediate",
+    duration: "4 Months",
+    chapters: 10,
+    students: 0,
+    progress: 0,
+    status: "Available",
+    price: 49,
+    regularPrice: 49,
+    launchLimit: 100,
+    certificate: true,
+    image: `${BASE}images/courses/ros2-autonomous-mobile-robotics.jpg`,
+    description:
+      "Develop autonomous mobile robot applications with ROS 2, Python, robot modelling, sensor integration, simulation, SLAM, localization and navigation.",
+    learningOutcomes: [
+      "Understand ROS 2 nodes, topics, services and actions",
+      "Build robot software components using Python and ROS 2 tools",
+      "Model and visualise mobile robots using URDF and RViz",
+      "Work with LiDAR, IMU, odometry and simulation environments",
+      "Explore mapping, localization and autonomous navigation with Nav2",
+    ],
+  },
+
 ];
 
 export default courses;
